@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Smart Campus Hub",
+      "request": "launch",
+      "mainClass": "com.campus.hub.Main",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
